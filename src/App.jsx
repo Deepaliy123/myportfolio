@@ -1,8 +1,18 @@
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import About from "./components/About";
+import Skills from "./components/Skills";
+
 function App() {
   return (
-    <div>
-      <h1>Hello, Portfolio!</h1>
-    </div>
+    <>
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Skills />
+      </main>
+    </>
   );
 }
 
